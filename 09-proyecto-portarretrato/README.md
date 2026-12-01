@@ -1,8 +1,8 @@
 # Portarretrato Digital con IA
 
 Integrantes:
-Angelo Aaron Vergara Jacobo
-Omar Ernesto Rodríguez Gamez
+Angelo Aaron Vergara Jacobo,
+Omar Ernesto Rodríguez Gamez,
 Diego Martinez
 
 Pipeline automático en Python que transforma fotografías estáticas en retratos animados combinando **FLUX.2-klein-4B** (restauración y estilización) con **LivePortrait** (animación facial guiada por video).
